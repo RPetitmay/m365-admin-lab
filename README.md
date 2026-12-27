@@ -292,12 +292,3 @@ New members only see the **General** channel at first. Other channels are under 
  
 ---
  
-## Résumé bullets
- 
-- Administered a Microsoft 365 Business Premium tenant: provisioned 10 users via single and bulk CSV import, managed licensing, and configured Microsoft 365 groups, distribution lists, security groups, and shared mailboxes
-- Resolved common end-user tickets including password and MFA resets, mailbox delegation, Send As, email forwarding, deleted-item recovery, and message tracing
-- Found that MFA was not being enforced and deployed a Conditional Access policy requiring MFA for all users, with admin lockout protection; verified enforcement in Entra sign-in logs
-- Performed a full user offboarding: blocked sign-in, revoked sessions, converted the mailbox to shared, granted least-privilege manager access, reclaimed the license, and removed all group memberships
-- Diagnosed sign-in failures and portal errors using Entra sign-in logs, error codes (50126), Service health, and Outlook error details
-- Created and managed Microsoft Teams teams, channels, and membership through the Microsoft 365 and Teams admin centers
- 
